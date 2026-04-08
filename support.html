@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PatchPilot Mobile Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #f5f7ff;
+      --muted: #b3bddb;
+      --accent: #47d8d1;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #09101f 0%, #111934 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .card {
+      background: rgba(18, 26, 48, 0.82);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    h1, h2 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.15rem;
+    }
+
+    p, li {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>PatchPilot Mobile Support</h1>
+
+      <p>
+        PatchPilot Mobile is the iPhone and iPad companion for a self-hosted PatchPilot server.
+        It requires a running PatchPilot installation and does not work as a standalone service.
+      </p>
+
+      <h2>Project</h2>
+      <p>
+        PatchPilot server project:
+        <a href="https://github.com/DazClimax/patchpilot">github.com/DazClimax/patchpilot</a>
+      </p>
+
+      <h2>Getting help</h2>
+      <ul>
+        <li>Check the project documentation in the GitHub repository</li>
+        <li>Use GitHub Issues for bug reports and support requests</li>
+        <li>Include your app version, iOS version, and a short description of the problem</li>
+      </ul>
+
+      <h2>Required setup</h2>
+      <p>
+        Before using the mobile app, make sure you have a working PatchPilot server
+        installation and valid credentials for that server.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PatchPilot Mobile Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #f5f7ff;
+      --muted: #b3bddb;
+      --accent: #47d8d1;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #09101f 0%, #111934 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .card {
+      background: rgba(18, 26, 48, 0.82);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    h1, h2 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.15rem;
+    }
+
+    p, li {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .meta {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>PatchPilot Mobile Privacy Policy</h1>
+      <p class="meta">Last updated: April 8, 2026</p>
+
+      <p>
+        PatchPilot Mobile is a companion app for a self-hosted PatchPilot server.
+        It does not provide a standalone cloud service. You connect the app to a
+        PatchPilot server that you control or that is operated for you.
+      </p>
+
+      <h2>1. What PatchPilot Mobile does</h2>
+      <p>
+        The app connects to a PatchPilot server to display system status, updates,
+        failures, activities, and related administration data on iPhone and iPad.
+      </p>
+
+      <h2>2. Data stored on your device</h2>
+      <ul>
+        <li>Configured server URL</li>
+        <li>Authentication token stored in the iOS Keychain</li>
+        <li>Username and role for the current session</li>
+        <li>Language, app protection, and pinned system preferences</li>
+        <li>Optional push notification relay settings</li>
+        <li>Purchase and entitlement state provided by Apple</li>
+      </ul>
+
+      <h2>3. Data sent by the app</h2>
+      <p>The app may send data to the following services, depending on how you use it:</p>
+      <ul>
+        <li>Your configured PatchPilot server, for authentication and system data</li>
+        <li>Apple, for push notifications and In-App Purchases</li>
+        <li>An optional push relay configured for your PatchPilot setup</li>
+        <li>Google Mobile Ads, if ads are shown in the free version</li>
+      </ul>
+
+      <h2>4. Push notifications</h2>
+      <p>
+        If you enable notifications, the app registers a device token with Apple Push
+        Notification service (APNs). Depending on your configuration, the token may
+        also be sent to the configured PatchPilot push relay so that notifications
+        can be delivered to your device.
+      </p>
+
+      <h2>5. In-App Purchases</h2>
+      <p>
+        Purchases for monthly, yearly, or lifetime ad-free access are handled by Apple.
+        PatchPilot Mobile does not receive your payment details. Purchase status and
+        entitlements are provided by Apple through StoreKit.
+      </p>
+
+      <h2>6. Advertising</h2>
+      <p>
+        The free version of the app may display ads using Google Mobile Ads. Google
+        may process device or advertising-related data as described in Google's own
+        privacy documentation. Purchasing an ad-free option removes ads in the app.
+      </p>
+
+      <h2>7. Face ID, Touch ID, and PIN</h2>
+      <p>
+        If enabled, Face ID, Touch ID, or a locally stored PIN can be used to protect
+        access to the app. Biometric data is handled by iOS and is not accessible to
+        PatchPilot Mobile.
+      </p>
+
+      <h2>8. Data retention</h2>
+      <p>
+        Data stored locally remains on your device until you remove it, sign out, or
+        delete the app. Data processed by your PatchPilot server is governed by the
+        server you operate or use.
+      </p>
+
+      <h2>9. Third-party services</h2>
+      <ul>
+        <li>Apple App Store and StoreKit</li>
+        <li>Apple Push Notification service (APNs)</li>
+        <li>Google Mobile Ads</li>
+      </ul>
+
+      <h2>10. Support</h2>
+      <p>
+        Project and support information is available at
+        <a href="https://github.com/DazClimax/patchpilot">github.com/DazClimax/patchpilot</a>.
+      </p>
+
+      <h2>11. Changes to this policy</h2>
+      <p>
+        This policy may be updated when app functionality, legal requirements, or
+        third-party integrations change. The latest version will be published on this page.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
